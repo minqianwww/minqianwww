@@ -1,7 +1,7 @@
 ### Hi, I'm Minqian 👋
 
 Computer Engineering student at the **University of Michigan** (dual degree with the UM-SJTU Joint Institute).
-I'm interested in **ASIC design, AI accelerators, and CPU architecture**, and I'm looking for **Summer 2027 internships**.
+I'm interested in **CPU architecture, AI accelerators, and ASIC design**, and I'm looking for **Summer 2027 internships**.
 
 #### Projects
 
@@ -18,4 +18,4 @@ SystemVerilog · Verilog · Chisel/Scala · Python · Cadence Virtuoso · Innovu
 
 #### Contact
 
-[LinkedIn](https://www.linkedin.com/in/minqian-wang-139148432/)
+[LinkedIn](https://www.linkedin.com/in/minqian-wang-/)
